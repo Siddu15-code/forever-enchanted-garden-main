@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday, My Love ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/birthday.css" />
+</head>
+<body>
+
+<!-- ================= LANDING / COUNTDOWN ================= -->
+<div id="landing" class="landing">
+  <div class="landing-inner">
+    <h1 class="landing-title">❤️ Happy Birthday, My Love ❤️</h1>
+    <div id="countdown" class="countdown">5</div>
+    <p class="landing-sub">A little surprise is unfolding just for you…</p>
+  </div>
+</div>
+
+<!-- ================= AMBIENT LAYERS ================= -->
+<div class="bg-gradient"></div>
+<div class="stars" id="stars"></div>
+<div class="particles" id="particles"></div>
+<div class="hearts" id="hearts"></div>
+<div class="petals" id="petals"></div>
+
+<!-- ================= MAIN SITE ================= -->
+<main id="site" class="site hidden">
+
+  <!-- HERO -->
+  <section class="hero reveal">
+    <div class="hero-card glass">
+      <p class="eyebrow">To my forever</p>
+      <h1 class="hero-title">
+        Happy Birthday,<br/>
+        <span class="grad-text">Bhavi</span> ❤️
+      </h1>
+      <p class="hero-text">
+        Every moment with you is my favorite memory.<br/>
+        Thank you for filling my life with love, happiness, and endless smiles.<br/>
+        You are my heart, my happiness, and my forever.
+      </p>
+      <button class="glow-btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+        Start the Surprise ❤️
+      </button>
+    </div>
+    <div class="scroll-hint">scroll ✨</div>
+  </section>
+
+  <!-- LOVE LETTER -->
+  <section id="letter" class="section reveal">
+    <h2 class="section-title">A Letter From My Heart</h2>
+    <div class="letter-card glass">
+      <p id="letter-text" class="letter-text"></p>
+      <span class="cursor" id="cursor">|</span>
+    </div>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section class="section reveal">
+    <h2 class="section-title">Our Beautiful Memories</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- OUR JOURNEY TIMELINE -->
+  <section class="section reveal">
+    <h2 class="section-title">Our Journey ❤️</h2>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <!-- I LOVE YOU FOREVER (glow reveal before final) -->
+  <section id="forever-section" class="section reveal center">
+    <h2 id="forever-glow" class="forever-glow">I Love You Forever ❤️</h2>
+  </section>
+
+
+  <!-- 20 REASONS -->
+  <section class="section reveal">
+    <h2 class="section-title">20 Reasons I Love You</h2>
+    <div class="reasons" id="reasons"></div>
+  </section>
+
+  <!-- BIRTHDAY WISHES -->
+  <section class="section reveal">
+    <h2 class="section-title">My Wishes For You</h2>
+    <div class="wishes" id="wishes"></div>
+  </section>
+
+  <!-- SURPRISE -->
+  <section class="section reveal center">
+    <h2 class="section-title">A Little Surprise</h2>
+    <button id="surprise-btn" class="glow-btn big">🎁 Open Your Birthday Surprise</button>
+    <div id="surprise-msg" class="surprise-msg glass hidden">
+      <h3>✨ You are my whole universe ✨</h3>
+      <p>Every star in the sky is jealous of the light in your eyes.<br/>Today the world celebrates the day my greatest blessing was born.</p>
+    </div>
+  </section>
+
+  <!-- FINAL MESSAGE -->
+  <section class="section reveal">
+    <div class="final-card glass gold">
+      <h2>❤️ Happy Birthday, Bhavi ❤️</h2>
+      <p>
+        You are not just my love.<br/>
+        You are my peace,<br/>
+        my home,<br/>
+        my happiness,<br/>
+        my prayer,<br/>
+        and my forever.<br/><br/>
+        Thank you for walking into my life and making every ordinary day feel magical.<br/><br/>
+        No matter how many birthdays we celebrate,<br/>
+        my love for you will only grow stronger.<br/><br/>
+        I promise to protect your smile,<br/>
+        stand beside you in every situation,<br/>
+        hold your hand through every storm,<br/>
+        and love you with all my heart.<br/><br/>
+        <em>Happy Birthday, My Bhavi ❤️</em><br/><br/>
+        Forever Yours,<br/>
+        <span class="grad-text" style="font-family:var(--font-display);font-size:1.6em">Siddharth ❤️</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ENDING -->
+  <footer class="ending reveal">
+    <h2 class="grad-text">Forever Yours ❤️</h2>
+    <p>Made with all my love ❤️ — Siddharth</p>
+  </footer>
+
+</main>
+
+<!-- Confetti / fireworks canvas -->
+<canvas id="fx-canvas"></canvas>
+
+<script src="/birthday.js"></script>
+</body>
+</html>
