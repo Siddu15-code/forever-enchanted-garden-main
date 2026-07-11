@@ -9,7 +9,7 @@
 /* ---------- Photo data ---------- */
 const PHOTOS = [
   {
-    url: "src/assets/1.jpeg",
+    url: "/images/1.jpeg",
     emoji: "❤️",
     title: "Our First Photo Together ❤️",
     date: "29 August 2022",
@@ -21,7 +21,7 @@ Nik gurthunado ledhoo...
 Manam first time oka photo dhigina rojuuuu.`,
   },
   {
-    url: "src/assets/2.jpeg",
+    url: "/images/2.jpeg",
     emoji: "🌿",
     title: "Our First Temple Together ❤️",
     date: "7 September 2023",
@@ -34,7 +34,7 @@ Chala manchiga dharsanam chesukunam.
 Ah roj eppatiki special.`,
   },
   {
-    url: "src/assets/3.jpeg",
+    url: "/images/3.jpeg",
     emoji: "🌊",
     title: "Our First Trip Together ❤️",
     date: "",
@@ -47,7 +47,7 @@ Ah memories...
 Chala bhaga enjoy chesinam.`,
   },
   {
-    url: "src/assets/4.jpeg",
+    url: "/images/4.jpeg",
     emoji: "🏰",
     title: "My Favorite Photo ❤️",
     date: "",
@@ -56,7 +56,7 @@ E photo chusinappudalla mana memories anni gurthosthayi.
 Edhi naa heart ki chala close.`,
   },
   {
-    url: "src/assets/5.jpeg",
+    url: "/images/5.jpeg",
     emoji: "💖",
     title: "Our Third Trip ❤️",
     date: "",
@@ -67,7 +67,7 @@ Nen nitho spend chesina time matram eppatiki marchipolenu.
 Nitho unna prathi second naa favourite memory.`,
   },
   {
-    url: "src/assets/6.jpeg",
+    url: "/images/6.jpeg",
     emoji: "🚆",
     title: "Our Second Train Journey ❤️",
     date: "",
@@ -78,7 +78,7 @@ Ah feeling ah veree.
 Train journey motham chala enjoy chesinam.`,
   },
   {
-    url: "src/assets/7.jpeg",
+    url: "/images/7.jpeg",
     emoji: "🌸",
     title: "Three Beautiful Days ❤️",
     date: "",
@@ -91,11 +91,11 @@ Chala enjoy chesinam.
 Ee memories eppatiki special.`,
   },
   {
-    url: "src/assets/8.jpeg",
+    url: "/images/8.jpeg",
     emoji: "✨",
-    title: "Lord Venkateswara swamy Blessing ❤️",
+    title: "Lord Venkateswara Swamy Blessing ❤️",
     date: "",
-    memory: `Manam iddaram Kalisi venkateswara Swamy ni chusina roju.
+    memory: `Manam iddaram Kalisi Venkateswara Swamy ni chusina roju.
 Nak ee memory chalu.
 Manam ee photo dhiganiki antha kasta padamooo.
 Mummy Daddy vallani pampinchi mari photo dhiginam.
@@ -107,10 +107,10 @@ Ee memory naa life lo eppatiki special.`,
   },
 ];
 
-const GALLERY_ENDING = `"Prathi photo oka memory.
+const GALLERY_ENDING = `Prathi photo oka memory.
 Prathi memory oka smile.
 Prathi smile ki reason nuvve.
-Love You Forever Bhavi ❤️"`;
+Love You Forever Bhavi ❤️`;
 
 const TIMELINE = [
   { title: "The Day We Met", date: "16 July 2004", text: "The day destiny quietly began writing our love story. fate had already connected our hearts." },
